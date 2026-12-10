@@ -77,7 +77,7 @@ export function buildRssXml(baseUrl: string): string {
   const cleanBase = normalizeBaseUrl(baseUrl);
   const homeUrl = buildAbsoluteUrl(cleanBase, '/');
   const rssUrl = buildAbsoluteUrl(cleanBase, '/rss.xml');
-  const pubDateKst = 'Tue, 24 Nov 2026 09:00:00 +0900';
+  const pubDateKst = 'Thu, 10 Dec 2026 09:00:00 +0900';
 
   const itemsXml = SEO_PAGES.filter(
     (page) => page.path !== '/privacy' && page.path !== '/terms'

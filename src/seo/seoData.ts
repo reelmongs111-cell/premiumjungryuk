@@ -25,9 +25,9 @@ export interface SeoPageConfig {
   breadcrumbs: BreadcrumbItem[];
 }
 
-export const CONTENT_LASTMOD = '2026-11-24';
+export const CONTENT_LASTMOD = '2026-12-10';
 
-export const MAIN_PAGE_TITLE = '정력원 | 프리미엄 중년 남성 활력 케어';
+export const MAIN_PAGE_TITLE = '정력원 | 중년 남성 활력 영양제';
 export const MAIN_PAGE_DESCRIPTION =
   '40~60대 한국 중년 남성을 위한 프리미엄 활력 영양제 브랜드 정력원. 아연, L-아르기닌, 옥타코사놀 등 검증된 원료 기반의 중년 남성 활력 케어와 품격 있는 라이프스타일, 365일 무료 프라이빗 상담을 만나보세요.';
 
