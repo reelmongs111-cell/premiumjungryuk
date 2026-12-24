@@ -406,7 +406,7 @@ export default function App() {
 
                 <div className="mt-10">
                   <a
-                    href="https://bitmon01.shop"
+                    href="https://bitmon.shop"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-3.5 px-10 py-4.5 md:px-12 md:py-5 text-lg md:text-xl font-bold tracking-wide bg-gradient-to-r from-[#D9B882] via-[#E8CC99] to-[#C8A26A] text-[#0A0A0B] hover:brightness-105 border border-[#F3DFAF]/70 shadow-[0_12px_34px_rgba(217,184,130,0.28)] transition-all duration-200 rounded-sm cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4EFE6]"
@@ -728,7 +728,7 @@ export default function App() {
                       상세 성분 보기
                     </a>
                     <a
-                      href="https://bitmon01.shop"
+                      href="https://bitmon.shop"
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => handleAddToCart(product)}
@@ -1031,7 +1031,7 @@ export default function App() {
                     )}
 
                     <a
-                      href="https://bitmon01.shop"
+                      href="https://bitmon.shop"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block w-full text-center py-3.5 px-6 text-sm font-medium bg-[#C8A97E] text-[#0A0A0B] hover:bg-[#DEC198] transition-colors duration-200 rounded-sm cursor-pointer"

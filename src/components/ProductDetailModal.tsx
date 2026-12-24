@@ -146,7 +146,7 @@ export function ProductDetailModal({
                 닫기
               </button>
               <a
-                href="https://bitmon01.shop"
+                href="https://bitmon.shop"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {

@@ -56,7 +56,7 @@ export function Header({ onNavigate }: HeaderProps) {
         {/* Zone 3: 1 primary action + mobile menu toggle */}
         <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
           <a
-            href="https://bitmon01.shop"
+            href="https://bitmon.shop"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-3.5 py-2 sm:px-5 sm:py-2.5 text-xs sm:text-sm font-semibold bg-[#D4B072] text-[#0A0A0B] hover:bg-[#E7C88E] transition-colors duration-200 rounded-sm whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F4EFE6]"
@@ -94,7 +94,7 @@ export function Header({ onNavigate }: HeaderProps) {
           ))}
           <div className="pt-4">
             <a
-              href="https://bitmon01.shop"
+              href="https://bitmon.shop"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}

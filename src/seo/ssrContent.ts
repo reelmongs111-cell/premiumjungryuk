@@ -28,7 +28,7 @@ export function buildSsrRootHtml(matchedPage?: SeoPageConfig): string {
           <a href="/faq" style="color:#D6CEC2;text-decoration:none;">FAQ</a>
           <a href="/support" style="color:#D6CEC2;text-decoration:none;">고객센터</a>
         </nav>
-        <a href="https://bitmon01.shop" rel="noopener noreferrer" style="color:#0A0A0B;background:#D4B072;padding:10px 18px;font-weight:600;text-decoration:none;">정력원 바로가기</a>
+        <a href="https://bitmon.shop" rel="noopener noreferrer" style="color:#0A0A0B;background:#D4B072;padding:10px 18px;font-weight:600;text-decoration:none;">정력원 바로가기</a>
       </div>
     </header>`;
 
@@ -105,7 +105,7 @@ export function buildSsrRootHtml(matchedPage?: SeoPageConfig): string {
       <h1 style="color:#F4EFE6;font-size:40px;">${escapeHtml(pagePrimaryHeading)}</h1>
       <p>${escapeHtml(matchedPage.description)}</p>
       <img src="${escapeHtml(IMAGES.heroGentleman)}" alt="건장하고 당당한 체형에 세련된 다크 쓰리피스 수트를 입고 서울 고급 호텔 라운지에 선 40대 한국 중년 남성 모델" />
-      <p><a href="https://bitmon01.shop" rel="noopener noreferrer" style="color:#C8A97E;">정력원 바로가기</a></p>
+      <p><a href="https://bitmon.shop" rel="noopener noreferrer" style="color:#C8A97E;">정력원 바로가기</a></p>
       <ul>
         ${HERO_PILLARS.map((p) => `<li><strong>${escapeHtml(p.title)}</strong>: ${escapeHtml(p.detail)}</li>`).join('')}
       </ul>
